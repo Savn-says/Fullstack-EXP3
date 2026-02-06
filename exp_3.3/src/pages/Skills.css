@@ -1,0 +1,86 @@
+.skills-page {
+  animation: fadeIn 0.4s ease;
+}
+
+.skills-page h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.skills-intro {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.skills-container {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.skills-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.skill-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.skill-tab:hover {
+  color: var(--text-primary);
+  background: var(--bg-card);
+}
+
+.skill-tab.active {
+  color: var(--accent);
+  background: rgba(0, 212, 170, 0.15);
+}
+
+.tab-icon {
+  font-size: 1.1rem;
+}
+
+.skills-content {
+  padding: 2rem;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+
+.skill-item {
+  padding: 0.75rem 1rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius);
+  text-align: center;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
+}
+
+.skill-item:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
